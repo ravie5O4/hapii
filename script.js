@@ -52,11 +52,11 @@ const button = document.getElementById("valentinesButton");
 
 button.addEventListener("click", () => {
   if (button.textContent === "Click Me! ❤") {
-    button.textContent = "loading...";
+    button.textContent = "i love you";
     fetch('send_mail.php')
       .then(response => {
         if (response.ok) {
-          button.textContent = "I love you so much. You are the best thing that has ever happened to me 🤍";
+          button.textContent = "You are the best thing that has ever happened to me 🤍";
         } else {
           console.error('Failed to send email');
         }
